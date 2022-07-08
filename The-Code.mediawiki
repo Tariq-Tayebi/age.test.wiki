@@ -1,0 +1,17 @@
+I used:
+#print() 
+#input()
+#variables()
+#math functions()
+
+Print:
+In Python You Use print to print text
+
+Input:
+In Python I used inputs to ask questions
+
+Variables:
+In Python I used variable to store information
+
+Functions:
+I used Math Functions to add and minus ints to get the age and birth year.
